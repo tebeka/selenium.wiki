@@ -58,23 +58,23 @@ Selenium is a suite of tools to automate web app testing across many platforms. 
 
 **Advantages of  SELENIUM**
 
-           Open source, Free software
+* Open source, Free software
 
-           Easy Installation
+* Easy Installation
 
-           Easy Record and Play back
+* Easy Record and Play back
 
-           Supports Multiple operating systems
+* Supports Multiple operating systems
 
-           Supports Multiple Browser Testing
+* Supports Multiple Browser Testing
 
-           Can convert scripts in to other languages (Java, C#, Python, Pearl etc…)
+* Can convert scripts in to other languages (Java, C#, Python, Pearl etc…)
 
-           Easy to learn
+* Easy to learn
 
-           Script once, Run on multiple browsers
+* Script once, Run on multiple browsers
 
-         Testing tool for browser‐based testing of web applications. It can be used both for functional, compatibility (it has extensive cross‐browser support) and regression testing. 
+Testing tool for browser‐based testing of web applications. It can be used both for functional, compatibility (it has extensive cross‐browser support) and regression testing. 
 
 DISADVANTAGES OF SELENIUM
 
